@@ -1,0 +1,12 @@
+services:
+  kasir:
+    build: .
+    restart: unless-stopped
+    environment:
+      KASIR_KEY: ${KASIR_KEY:?Set KASIR_KEY}
+    volumes:
+      - kasir_data:/data
+    ports:
+      - "127.0.0.1:8080:8080"
+volumes:
+  kasir_data:

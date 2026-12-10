@@ -1,0 +1,10 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.jks
+*.keystore
+.env
+**/.env
+*.sqlite*
+__pycache__/
